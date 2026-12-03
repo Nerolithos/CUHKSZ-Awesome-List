@@ -1,5 +1,6 @@
 """Check generated content, unique entries, and repository-local links offline."""
 import json
+import os
 import re
 from pathlib import Path
 from urllib.parse import unquote
@@ -17,8 +18,14 @@ for p in projects:
     assert p['default_branch_commit_at'][:10]<=p['checked_on'], 'Future commit'
 for name,content in render().items():
     assert (ROOT/name).read_text()==content, f'Regenerate {name}: python3 scripts/render.py'
-for f in ROOT.rglob('*.md'):
-    if '.git' in f.parts: continue
+def markdown_files():
+    for directory, folders, files in os.walk(ROOT):
+        folders[:] = [name for name in folders if name not in {'.git', '__pycache__', '.venv', 'node_modules'}]
+        for name in files:
+            if name.endswith('.md'):
+                yield Path(directory) / name
+
+for f in markdown_files():
     for link in re.findall(r'\]\(([^\s)]+)\)',f.read_text()):
         if '://' in link or link.startswith(('mailto:','#')): continue
         target=unquote(link.split('#')[0])

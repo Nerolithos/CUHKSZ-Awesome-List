@@ -1,0 +1,52 @@
+name: Update repository statistics
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-metadata.yml'
+      - 'scripts/update_metadata.py'
+      - 'scripts/render.py'
+  schedule:
+    # Monday 01:23 UTC / 北京时间周一 09:23
+    - cron: '23 1 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-repository-statistics
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch stars, language, archive status, and latest default-branch commit
+        run: python3 scripts/update_metadata.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Render and validate
+        run: |
+          python3 scripts/render.py
+          python3 scripts/check.py
+          python3 -m unittest discover -s tests
+      - name: Commit updated statistics
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/projects.json README.md README.zh-CN.md docs/SELECTION.md
+          if git diff --cached --quiet; then
+            echo 'No statistics changed.'
+            exit 0
+          fi
+          git commit -m 'docs: refresh weekly repository statistics'
+          git push origin HEAD
