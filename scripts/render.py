@@ -66,6 +66,8 @@ def render():
                 desc=p['summary_zh' if zh else 'summary_en']
                 badge=language_badge(p['language'])
                 badge=(' ' + badge) if badge else ''
+                if p.get('demo_url'):
+                    badge += f" ([{'在线演示' if zh else 'Live demo'}]({p['demo_url']}))"
                 s.append(f"- [{name}]({p['html_url']}){badge} — {desc} ⭐ {p['stargazers_count']}; {activity(p,zh)} ({p['default_branch_commit_at'][:10]}); {lic}.")
         if zh:
             s += ['', '<a id="contributing"></a>', '', '## 参与贡献', '', '欢迎通过 Issue 推荐资源，或按[贡献指南](CONTRIBUTING.zh-CN.md)提交 PR。自荐请说明关系，提供公开关联依据，并保持双语简介一致。', '', '请遵守[行为准则](CODE_OF_CONDUCT.zh-CN.md)。更正、失效链接及移除请求同样欢迎；收录不表示作者已接受邀请或加入维护团队。', '', '<a id="license"></a>', '', '## 许可与声明', '', '本仓库原创内容采用 [MIT](LICENSE)，中文解释见[维护说明](docs/MAINTAINING.md)。被链接项目及第三方内容保留各自许可。', '', '校园指南与课程记录可能过时；转学分结果以学校审批为准。项目、课程与实验室名称仅用于识别，不代表学校或作者背书。', '', '组织方式参考 [Awesome](https://github.com/sindresorhus/awesome) 与大学社区资源项目；[参考来源](docs/REFERENCES.md)记录具体借鉴方式。本列表尚未声称被官方 Awesome 目录收录。']
@@ -83,7 +85,7 @@ def render():
     for p in sorted(projects,key=lambda p:p['full_name'].lower()):
         s += [f"- [{p['full_name']}]({p['evidence_url']}) — {p['affiliation_note']}"]
         if p.get('license_note'):s.append('  '+p['license_note'])
-    s += ['', 'All contact statuses are `not_contacted`. The author’s NeuroTrip and weblog are self-nominated and receive the same license and activity labels as other entries. / 联系状态全部为未联系；作者自荐的 NeuroTrip 与 weblog 使用相同许可和活跃度标准。', '', 'High-star historical candidates such as archived netdisk utilities and older homework collections were not used to inflate the selection. The LGU keyword also returned Lahore Garrison University projects, which were excluded. / 未用归档网盘工具或旧作业集凑高 Star 项目数；LGU 搜索中出现的 Lahore Garrison University 项目已排除。', '', 'See [methodology and references](REFERENCES.md) and [outreach templates](OUTREACH.md).']
+    s += ['', 'All contact statuses are `not_contacted`. The repository author’s NeuroTrip and weblog are self-nominated, and BetterSISSearch is submitted by its own author; each receives the same license and activity labels as other entries. / 联系状态全部为未联系；仓库作者自荐的 NeuroTrip 与 weblog、以及作者自荐的 BetterSISSearch，均适用相同的许可与活跃度标准。', '', 'High-star historical candidates such as archived netdisk utilities and older homework collections were not used to inflate the selection. The LGU keyword also returned Lahore Garrison University projects, which were excluded. / 未用归档网盘工具或旧作业集凑高 Star 项目数；LGU 搜索中出现的 Lahore Garrison University 项目已排除。', '', 'See [methodology and references](REFERENCES.md) and [outreach templates](OUTREACH.md).']
     files['docs/SELECTION.md']='\n'.join(s)+'\n'
     return files
 

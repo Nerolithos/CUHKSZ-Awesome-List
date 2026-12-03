@@ -368,5 +368,30 @@
     "contact_status": "not_contacted",
     "language": "JavaScript",
     "language_checked_on": "2026-12-03"
+  },
+  {
+    "full_name": "Josh-Zhangccc/better-sissearch",
+    "html_url": "https://github.com/Josh-Zhangccc/better-sissearch",
+    "description": "BetterSISSearch — fast, visual course planner for CUHK-SZ students (2026 AI Vibe Coding Competition)",
+    "demo_url": "https://josh-zhangccc.github.io/better-sissearch/",
+    "stargazers_count": 0,
+    "pushed_at": "2026-11-28T12:12:07Z",
+    "updated_at": "2026-11-24T02:37:17Z",
+    "archived": false,
+    "fork": false,
+    "default_branch": "main",
+    "license": null,
+    "default_branch_commit_at": "2026-11-28T12:12:05Z",
+    "commit_url": "https://github.com/Josh-Zhangccc/better-sissearch/commit/f3e0165652dbff736e5fb44ebaef652b229f64f4",
+    "category": "campus",
+    "summary_en": "Course planner for CUHK-SZ students: a static SIS class snapshot turned into a visual timetable with live conflict checks and copyable class numbers, no login required.",
+    "summary_zh": "面向港中深学生的选课排表器：把 SIS Class Search 课表快照做成可视化时间表，冲突实时标红，并直接给出可复制的 4 位 class number，无需登录。",
+    "evidence_url": "https://github.com/Josh-Zhangccc/better-sissearch#readme",
+    "affiliation_note": "README explicitly targets CUHK-SZ undergraduates and links a live demo built on SIS Class Search data. / README 明确面向港中深本科生，并链接基于 SIS Class Search 数据的在线演示。",
+    "checked_on": "2026-12-03",
+    "contact_status": "not_contacted",
+    "license_note": "No license file in the repository; listed as a public resource with reuse permission unconfirmed. Data is a snapshot of SIS Class Search listings. / 仓库无许可文件，按公开资源收录，复用授权未确认；数据取自 SIS Class Search 课表快照。",
+    "language": "HTML",
+    "language_checked_on": "2026-12-03"
   }
 ]
