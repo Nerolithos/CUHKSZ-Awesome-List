@@ -12,7 +12,7 @@ A community-curated list of projects, developer tools, learning resources, and u
 
 Start with something that helps a fellow student. New projects are welcome, with no star threshold. School connections require public evidence; personal identities are never inferred.
 
-**16 projects**, updated **2026-12-03**. Stars and latest commit activity are refreshed weekly.
+**17 projects**, updated **2026-12-03**. Stars and latest commit activity are refreshed weekly.
 
 **Licensing:** This index includes open-source software and public resources. “License unclear” means explicit reuse permission has not been confirmed. Datasets, model weights, and third-party materials may carry separate terms.
 
@@ -48,6 +48,7 @@ See the [selection audit](docs/SELECTION.md), [contribution guide](CONTRIBUTING.
 ## Campus Tools
 
 - [LGU_Credit_Transfer_Search](https://github.com/Allgames817/LGU_Credit_Transfer_Search) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) — Search historical exchange-course credit-transfer mappings. ⭐ 15; Commit within 180 days (2026-11-07); Public resource · license unclear.
+- [better-sissearch](https://github.com/Josh-Zhangccc/better-sissearch) ![HTML](https://img.shields.io/badge/HTML-E34C26?style=flat-square) ([Live demo](https://josh-zhangccc.github.io/better-sissearch/)) — Course planner for CUHK-SZ students: a static SIS class snapshot turned into a visual timetable with live conflict checks and copyable class numbers, no login required. ⭐ 0; Commit within 180 days (2026-11-28); Public resource · license unclear.
 - [bbwatch](https://github.com/jsyzlbw/bbwatch) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — Blackboard updates and course-file downloads through a coding-agent plugin. ⭐ 8; Commit within 180 days (2026-12-01); MIT.
 - [LGUide](https://github.com/W111aaam/LGUide) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) — Student study dashboard with tools for managing daily learning. ⭐ 7; Commit within 180 days (2026-11-17); Public resource · license unclear.
 

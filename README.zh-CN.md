@@ -12,7 +12,7 @@
 
 从能帮助一个同学的项目开始。欢迎新作品，不设 Star 门槛；学校关联须有公开依据，不推断个人身份。
 
-共 **16 个项目**，数据更新于 **2026-12-03**，每周自动刷新 Star 与最近提交情况。
+共 **17 个项目**，数据更新于 **2026-12-03**，每周自动刷新 Star 与最近提交情况。
 
 **许可说明：** 列表同时索引开源软件和公开资源。“许可不明”仅表示未确认明确授权，不表示可自由复制、修改或分发。数据集、模型权重及第三方材料可能另有条款。
 
@@ -48,6 +48,7 @@
 ## 校园工具
 
 - [LGU_Credit_Transfer_Search](https://github.com/Allgames817/LGU_Credit_Transfer_Search) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) — 查询交流交换课程的历史转学分对应关系。 ⭐ 15; 180 天内有提交 (2026-11-07); 公开资源 · 许可不明.
+- [better-sissearch](https://github.com/Josh-Zhangccc/better-sissearch) ![HTML](https://img.shields.io/badge/HTML-E34C26?style=flat-square) ([在线演示](https://josh-zhangccc.github.io/better-sissearch/)) — 面向港中深学生的选课排表器：把 SIS Class Search 课表快照做成可视化时间表，冲突实时标红，并直接给出可复制的 4 位 class number，无需登录。 ⭐ 0; 180 天内有提交 (2026-11-28); 公开资源 · 许可不明.
 - [bbwatch](https://github.com/jsyzlbw/bbwatch) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 通过编程助手插件跟踪 Blackboard 更新并下载课件。 ⭐ 8; 180 天内有提交 (2026-12-01); MIT.
 - [LGUide](https://github.com/W111aaam/LGUide) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) — 整合学生日常学习与管理功能的学习面板。 ⭐ 7; 180 天内有提交 (2026-11-17); 公开资源 · 许可不明.
 
