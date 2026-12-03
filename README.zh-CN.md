@@ -58,8 +58,8 @@
 
 - [FlexiCodec](https://github.com/AmphionTeam/FlexiCodec) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 支持动态帧率的神经音频编解码器。 ⭐ 56; 180 天内有提交 (2026-08-20); MIT.
 - [BlenderLore](https://github.com/FreedomIntelligence/BlenderLore) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 研究从教程视频中学习 Blender 编程。 ⭐ 104; 180 天内有提交 (2026-10-14); Apache-2.0.
-- [gamecraft-bench](https://github.com/FreedomIntelligence/gamecraft-bench) ![Shell](https://img.shields.io/badge/Shell-89E051?style=flat-square) — 评测智能体在游戏引擎中构建可玩游戏的能力。 ⭐ 219; 180 天内有提交 (2026-10-22); Apache-2.0.
-- [OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 面向 OpenClaw 的医学 AI 技能集，作为研究资源收录。 ⭐ 3133; 180 天内有提交 (2026-07-21); 公开资源 · 许可不明.
+- [gamecraft-bench](https://github.com/FreedomIntelligence/gamecraft-bench) ![Shell](https://img.shields.io/badge/Shell-89E051?style=flat-square) — 评测智能体在游戏引擎中构建可玩游戏的能力。 ⭐ 220; 180 天内有提交 (2026-10-22); Apache-2.0.
+- [OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 面向 OpenClaw 的医学 AI 技能集，作为研究资源收录。 ⭐ 3132; 180 天内有提交 (2026-07-21); 公开资源 · 许可不明.
 - [TwinMarket](https://github.com/FreedomIntelligence/TwinMarket) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 使用大语言模型智能体模拟社会经济系统。 ⭐ 230; 181–365 天内有提交 (2026-03-07); MIT.
 - [DualCodec](https://github.com/jiaqili3/DualCodec) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square) — 结合语义表征的低帧率神经音频编解码器。 ⭐ 72; 181–365 天内有提交 (2026-03-11); MIT.
 - [Amphion](https://github.com/open-mmlab/Amphion) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 音频、音乐与语音生成工具箱。 ⭐ 10360; 181–365 天内有提交 (2026-03-25); MIT.
