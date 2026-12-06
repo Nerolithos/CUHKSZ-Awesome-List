@@ -12,7 +12,7 @@ A community-curated list of projects, developer tools, learning resources, and u
 
 Start with something that helps a fellow student. New projects are welcome, with no star threshold. School connections require public evidence; personal identities are never inferred.
 
-**17 projects**, updated **2026-12-03**. Stars and latest commit activity are refreshed weekly.
+**18 projects**, updated **2026-12-03 – 2026-12-07**. Stars and latest commit activity are refreshed weekly.
 
 **Licensing:** This index includes open-source software and public resources. “License unclear” means explicit reuse permission has not been confirmed. Datasets, model weights, and third-party materials may carry separate terms.
 
@@ -77,6 +77,7 @@ Community submissions are welcome. Private group invitations require voluntary s
 ## Useful Resources
 
 - [CUHKSZ-Manual](https://github.com/doutv/CUHKSZ-Manual) — Community-written campus survival manual. ⭐ 42; Commit within 180 days (2026-07-14); MIT.
+- [cuhk-sz-campus-3d-models](https://github.com/Josh-Zhangccc/cuhk-sz-campus-3d-models) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — CUHK-Shenzhen campus 3D scene assets (upper, middle and lower gardens and props) exported from an abandoned Unity project in glTF and Blender formats, with a CARLA-ready 12 m campus bus. ⭐ 2; Commit within 180 days (2026-12-02); CC-BY-4.0.
 - [weblog](https://github.com/Nerolithos/weblog) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) — Personal campus guide and course explanations for CUHKSZ students. ⭐ 23; Commit within 180 days (2026-12-03); Public resource · license unclear.
 
 <a id="contributing"></a>

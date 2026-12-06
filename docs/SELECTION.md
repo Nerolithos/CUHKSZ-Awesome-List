@@ -1,6 +1,6 @@
 # Selection audit / 收录核查
 
-Snapshot / 核查日期：2026-12-03。17 projects / 17 个项目。
+Snapshot / 核查日期：2026-12-03 – 2026-12-07。18 projects / 18 个项目。
 
 Ordered by stars for this audit only; README categories use alphabetical order. Dates are UTC commit dates. Archive status is checked on each refresh. / 本表仅为核查按 Star 排序；README 分类内按字母排序。日期为 UTC 提交日期，归档状态随刷新核查。
 
@@ -22,9 +22,10 @@ Ordered by stars for this audit only; README categories use alphabetical order. 
 | [Allgames817/LGU_Credit_Transfer_Search](https://github.com/Allgames817/LGU_Credit_Transfer_Search) | ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) | 15 | [2026-11-07](https://github.com/Allgames817/LGU_Credit_Transfer_Search/commit/c2da9133d5f811f9bc3baa5f8ef078137c9baae1) | Commit within 180 days / 180 天内有提交 | Unclear / 不明 |
 | [jsyzlbw/bbwatch](https://github.com/jsyzlbw/bbwatch) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | 8 | [2026-12-01](https://github.com/jsyzlbw/bbwatch/commit/bbb7bddfcc073450448012ee4b52affabdcce394) | Commit within 180 days / 180 天内有提交 | MIT |
 | [W111aaam/LGUide](https://github.com/W111aaam/LGUide) | ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) | 7 | [2026-11-17](https://github.com/W111aaam/LGUide/commit/7eff00b7de36f358a2b8dd129580d44819eafd4f) | Commit within 180 days / 180 天内有提交 | Unclear / 不明 |
+| [Josh-Zhangccc/cuhk-sz-campus-3d-models](https://github.com/Josh-Zhangccc/cuhk-sz-campus-3d-models) | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) | 2 | [2026-12-02](https://github.com/Josh-Zhangccc/cuhk-sz-campus-3d-models/commit/c6fe1e14db9cb2fe830e75d4cd42a257e4bbcfba) | Commit within 180 days / 180 天内有提交 | CC-BY-4.0 |
 | [Josh-Zhangccc/better-sissearch](https://github.com/Josh-Zhangccc/better-sissearch) | ![HTML](https://img.shields.io/badge/HTML-E34C26?style=flat-square) | 0 | [2026-11-28](https://github.com/Josh-Zhangccc/better-sissearch/commit/f3e0165652dbff736e5fb44ebaef652b229f64f4) | Commit within 180 days / 180 天内有提交 | Unclear / 不明 |
 
-Commit activity / 提交情况：180 days / 天内 **12**; 181–365 days / 天 **5**; over a year / 超过一年 **0**; archived / 已归档 **0**.
+Commit activity / 提交情况：180 days / 天内 **13**; 181–365 days / 天 **5**; over a year / 超过一年 **0**; archived / 已归档 **0**.
 
 ## Public connection evidence / 公开关联依据
 
@@ -39,6 +40,8 @@ Commit activity / 提交情况：180 days / 天内 **12**; 181–365 days / 天 
 - [jiaqili3/DualCodec](https://github.com/jiaqili3) — Author publicly identifies as a CUHK-Shenzhen PhD student. / 作者公开说明为港中深博士生。
 - [Josh-Zhangccc/better-sissearch](https://github.com/Josh-Zhangccc/better-sissearch#readme) — README explicitly targets CUHK-SZ undergraduates and links a live demo built on SIS Class Search data. / README 明确面向港中深本科生，并链接基于 SIS Class Search 数据的在线演示。
   No license file in the repository; listed as a public resource with reuse permission unconfirmed. Data is a snapshot of SIS Class Search listings. / 仓库无许可文件，按公开资源收录，复用授权未确认；数据取自 SIS Class Search 课表快照。
+- [Josh-Zhangccc/cuhk-sz-campus-3d-models](https://github.com/Josh-Zhangccc/cuhk-sz-campus-3d-models#readme) — README explicitly describes 3D scene assets of the CUHK-Shenzhen campus (upper, middle and lower garden); submitted by the repository author. / README 明确说明为港中深校园（上园、中园、下园）的三维场景资产，由仓库作者本人自荐。
+  Campus geometry and maps are CC BY 4.0; excluded third-party asset packs keep their own terms. / 校园模型与地图采用 CC BY 4.0；已排除的第三方素材包保留各自条款。
 - [jsyzlbw/bbwatch](https://github.com/jsyzlbw/bbwatch#readme) — README explicitly targets CUHK-SZ Blackboard. / README 明确面向港中深 Blackboard。
 - [Nerolithos/NeuroTrip](https://github.com/Nerolithos/weblog) — NeuroTrip README links the same author’s CUHKSZ weblog; author nominated it in this project request. / README 链接同一作者的港中深博客，且由作者在本次建库请求中主动提名。
 - [Nerolithos/weblog](https://github.com/Nerolithos/weblog#readme) — README explicitly describes a CUHKSZ campus and course blog. / README 明确说明为港中深校园与课程博客。
@@ -49,7 +52,7 @@ Commit activity / 提交情况：180 days / 天内 **12**; 181–365 days / 天 
 - [tonyyxliu/CUHKSZ-CSC4005](https://github.com/tonyyxliu/CUHKSZ-CSC4005#readme) — README explicitly identifies CUHK(SZ) CSC4005. / README 明确标注港中深 CSC4005 课程。
 - [W111aaam/LGUide](https://github.com/W111aaam/LGUide#readme) — README explicitly targets CUHKSZ students. / README 明确面向港中深学生。
 
-All contact statuses are `not_contacted`. The repository author’s NeuroTrip and weblog are self-nominated, and BetterSISSearch is submitted by its own author; each receives the same license and activity labels as other entries. / 联系状态全部为未联系；仓库作者自荐的 NeuroTrip 与 weblog、以及作者自荐的 BetterSISSearch，均适用相同的许可与活跃度标准。
+All contact statuses are `not_contacted`. The repository author’s NeuroTrip and weblog are self-nominated, and BetterSISSearch and cuhk-sz-campus-3d-models are submitted by their own author; each receives the same license and activity labels as other entries. / 联系状态全部为未联系；仓库作者自荐的 NeuroTrip 与 weblog、以及作者自荐的 BetterSISSearch 与 cuhk-sz-campus-3d-models，均适用相同的许可与活跃度标准。
 
 High-star historical candidates such as archived netdisk utilities and older homework collections were not used to inflate the selection. The LGU keyword also returned Lahore Garrison University projects, which were excluded. / 未用归档网盘工具或旧作业集凑高 Star 项目数；LGU 搜索中出现的 Lahore Garrison University 项目已排除。
 

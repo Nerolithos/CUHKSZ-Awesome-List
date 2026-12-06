@@ -12,7 +12,7 @@
 
 从能帮助一个同学的项目开始。欢迎新作品，不设 Star 门槛；学校关联须有公开依据，不推断个人身份。
 
-共 **17 个项目**，数据更新于 **2026-12-03**，每周自动刷新 Star 与最近提交情况。
+共 **18 个项目**，数据更新于 **2026-12-03 – 2026-12-07**，每周自动刷新 Star 与最近提交情况。
 
 **许可说明：** 列表同时索引开源软件和公开资源。“许可不明”仅表示未确认明确授权，不表示可自由复制、修改或分发。数据集、模型权重及第三方材料可能另有条款。
 
@@ -77,6 +77,7 @@
 ## 实用资源
 
 - [CUHKSZ-Manual](https://github.com/doutv/CUHKSZ-Manual) — 社区共同编写的龙大生存手册。 ⭐ 42; 180 天内有提交 (2026-07-14); MIT.
+- [cuhk-sz-campus-3d-models](https://github.com/Josh-Zhangccc/cuhk-sz-campus-3d-models) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 从弃置 Unity 工程导出的港中深校园三维场景资产（上园、中园、下园与道具），提供 glTF/Blender 格式及可直接进 CARLA 的 12 米校巴。 ⭐ 2; 180 天内有提交 (2026-12-02); CC-BY-4.0.
 - [weblog](https://github.com/Nerolithos/weblog) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) — 面向港中深学生的个人校园指南与课程讲解。 ⭐ 23; 180 天内有提交 (2026-12-03); 公开资源 · 许可不明.
 
 <a id="contributing"></a>
