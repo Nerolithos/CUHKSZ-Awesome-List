@@ -12,7 +12,7 @@
 
 从能帮助一个同学的项目开始。欢迎新作品，不设 Star 门槛；学校关联须有公开依据，不推断个人身份。
 
-共 **17 个项目**，数据更新于 **2026-12-03**，每周自动刷新 Star 与最近提交情况。
+共 **17 个项目**，数据更新于 **2026-12-07**，每周自动刷新 Star 与最近提交情况。
 
 **许可说明：** 列表同时索引开源软件和公开资源。“许可不明”仅表示未确认明确授权，不表示可自由复制、修改或分发。数据集、模型权重及第三方材料可能另有条款。
 
@@ -39,16 +39,16 @@
 
 ## 学习资源
 
-- [cuhksz-ml-notes](https://github.com/Heycys/cuhksz-ml-notes) ![HTML](https://img.shields.io/badge/HTML-E34C26?style=flat-square) — DDA5001 机器学习笔记，涵盖优化与神经网络等内容。 ⭐ 55; 181–365 天内有提交 (2026-05-20); 公开资源 · 许可不明.
-- [world-model-spatial-intelligence-course](https://github.com/overdued/world-model-spatial-intelligence-course) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square) — 世界模型与空间智能课程，包含阅读材料与实验。 ⭐ 15; 180 天内有提交 (2026-09-28); 代码 MIT / 内容 CC BY 4.0.
-- [CUHKSZ-CSC4005](https://github.com/tonyyxliu/CUHKSZ-CSC4005) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) — 并行编程课程材料，涵盖 CPU 与 GPU 编程。 ⭐ 88; 181–365 天内有提交 (2025-12-06); MIT.
+- [cuhksz-ml-notes](https://github.com/Heycys/cuhksz-ml-notes) ![HTML](https://img.shields.io/badge/HTML-E34C26?style=flat-square) — DDA5001 机器学习笔记，涵盖优化与神经网络等内容。 ⭐ 56; 181–365 天内有提交 (2026-05-20); 公开资源 · 许可不明.
+- [world-model-spatial-intelligence-course](https://github.com/overdued/world-model-spatial-intelligence-course) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square) — 世界模型与空间智能课程，包含阅读材料与实验。 ⭐ 16; 180 天内有提交 (2026-09-28); 代码 MIT / 内容 CC BY 4.0.
+- [CUHKSZ-CSC4005](https://github.com/tonyyxliu/CUHKSZ-CSC4005) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) — 并行编程课程材料，涵盖 CPU 与 GPU 编程。 ⭐ 88; 超过一年无提交 (2025-12-06); MIT.
 
 <a id="campus"></a>
 
 ## 校园工具
 
-- [LGU_Credit_Transfer_Search](https://github.com/Allgames817/LGU_Credit_Transfer_Search) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) — 查询交流交换课程的历史转学分对应关系。 ⭐ 15; 180 天内有提交 (2026-11-07); 公开资源 · 许可不明.
-- [better-sissearch](https://github.com/Josh-Zhangccc/better-sissearch) ![HTML](https://img.shields.io/badge/HTML-E34C26?style=flat-square) ([在线演示](https://josh-zhangccc.github.io/better-sissearch/)) — 面向港中深学生的选课排表器：把 SIS Class Search 课表快照做成可视化时间表，冲突实时标红，并直接给出可复制的 4 位 class number，无需登录。 ⭐ 0; 180 天内有提交 (2026-11-28); 公开资源 · 许可不明.
+- [LGU_Credit_Transfer_Search](https://github.com/Allgames817/LGU_Credit_Transfer_Search) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) — 查询交流交换课程的历史转学分对应关系。 ⭐ 16; 180 天内有提交 (2026-11-07); 公开资源 · 许可不明.
+- [better-sissearch](https://github.com/Josh-Zhangccc/better-sissearch) ![HTML](https://img.shields.io/badge/HTML-E34C26?style=flat-square) ([在线演示](https://josh-zhangccc.github.io/better-sissearch/)) — 面向港中深学生的选课排表器：把 SIS Class Search 课表快照做成可视化时间表，冲突实时标红，并直接给出可复制的 4 位 class number，无需登录。 ⭐ 1; 180 天内有提交 (2026-11-28); 公开资源 · 许可不明.
 - [bbwatch](https://github.com/jsyzlbw/bbwatch) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 通过编程助手插件跟踪 Blackboard 更新并下载课件。 ⭐ 8; 180 天内有提交 (2026-12-01); MIT.
 - [LGUide](https://github.com/W111aaam/LGUide) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) — 整合学生日常学习与管理功能的学习面板。 ⭐ 7; 180 天内有提交 (2026-11-17); 公开资源 · 许可不明.
 
@@ -59,10 +59,10 @@
 - [FlexiCodec](https://github.com/AmphionTeam/FlexiCodec) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 支持动态帧率的神经音频编解码器。 ⭐ 56; 180 天内有提交 (2026-08-20); MIT.
 - [BlenderLore](https://github.com/FreedomIntelligence/BlenderLore) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 研究从教程视频中学习 Blender 编程。 ⭐ 104; 180 天内有提交 (2026-10-14); Apache-2.0.
 - [gamecraft-bench](https://github.com/FreedomIntelligence/gamecraft-bench) ![Shell](https://img.shields.io/badge/Shell-89E051?style=flat-square) — 评测智能体在游戏引擎中构建可玩游戏的能力。 ⭐ 220; 180 天内有提交 (2026-10-22); Apache-2.0.
-- [OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 面向 OpenClaw 的医学 AI 技能集，作为研究资源收录。 ⭐ 3132; 180 天内有提交 (2026-07-21); 公开资源 · 许可不明.
-- [TwinMarket](https://github.com/FreedomIntelligence/TwinMarket) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 使用大语言模型智能体模拟社会经济系统。 ⭐ 230; 181–365 天内有提交 (2026-03-07); MIT.
+- [OpenClaw-Medical-Skills](https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 面向 OpenClaw 的医学 AI 技能集，作为研究资源收录。 ⭐ 3133; 180 天内有提交 (2026-07-21); 公开资源 · 许可不明.
+- [TwinMarket](https://github.com/FreedomIntelligence/TwinMarket) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 使用大语言模型智能体模拟社会经济系统。 ⭐ 231; 181–365 天内有提交 (2026-03-07); MIT.
 - [DualCodec](https://github.com/jiaqili3/DualCodec) ![Jupyter Notebook](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=flat-square) — 结合语义表征的低帧率神经音频编解码器。 ⭐ 72; 181–365 天内有提交 (2026-03-11); MIT.
-- [Amphion](https://github.com/open-mmlab/Amphion) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 音频、音乐与语音生成工具箱。 ⭐ 10360; 181–365 天内有提交 (2026-03-25); MIT.
+- [Amphion](https://github.com/open-mmlab/Amphion) ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square) — 音频、音乐与语音生成工具箱。 ⭐ 10363; 181–365 天内有提交 (2026-03-25); MIT.
 
 <a id="communities"></a>
 
@@ -77,7 +77,7 @@
 ## 实用资源
 
 - [CUHKSZ-Manual](https://github.com/doutv/CUHKSZ-Manual) — 社区共同编写的龙大生存手册。 ⭐ 42; 180 天内有提交 (2026-07-14); MIT.
-- [weblog](https://github.com/Nerolithos/weblog) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) — 面向港中深学生的个人校园指南与课程讲解。 ⭐ 23; 180 天内有提交 (2026-12-03); 公开资源 · 许可不明.
+- [weblog](https://github.com/Nerolithos/weblog) ![JavaScript](https://img.shields.io/badge/JavaScript-F1E05A?style=flat-square) — 面向港中深学生的个人校园指南与课程讲解。 ⭐ 23; 180 天内有提交 (2026-12-07); 公开资源 · 许可不明.
 
 <a id="contributing"></a>
 

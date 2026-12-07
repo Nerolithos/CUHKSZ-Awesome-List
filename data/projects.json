@@ -3,9 +3,9 @@
     "full_name": "open-mmlab/Amphion",
     "html_url": "https://github.com/open-mmlab/Amphion",
     "description": "Amphion (/æmˈfaɪən/) is a toolkit for Audio, Music, and Speech Generation. Its purpose is to support reproducible research and help junior researchers and engineers get started in the field of audio, music, and speech generation research and development.",
-    "stargazers_count": 10360,
+    "stargazers_count": 10363,
     "pushed_at": "2026-03-25T14:11:57Z",
-    "updated_at": "2026-12-02T23:56:25Z",
+    "updated_at": "2026-12-06T17:16:01Z",
     "archived": false,
     "fork": false,
     "default_branch": "main",
@@ -17,19 +17,19 @@
     "summary_zh": "音频、音乐与语音生成工具箱。",
     "evidence_url": "https://github.com/RMSnow",
     "affiliation_note": "Author profile explicitly describes leading Amphion at CUHK-Shenzhen. / 作者主页明确说明在港中深参与并主导 Amphion。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "license_note": "Code MIT; datasets and checkpoints may have separate terms. / 代码 MIT；数据集与权重可能采用独立条款。",
     "language": "Python",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "FreedomIntelligence/OpenClaw-Medical-Skills",
     "html_url": "https://github.com/FreedomIntelligence/OpenClaw-Medical-Skills",
     "description": "The largest open-source medical AI skills library for OpenClaw🦞.",
-    "stargazers_count": 3132,
+    "stargazers_count": 3133,
     "pushed_at": "2026-07-21T01:01:51Z",
-    "updated_at": "2026-12-03T05:55:37Z",
+    "updated_at": "2026-12-07T05:57:00Z",
     "archived": false,
     "fork": false,
     "default_branch": "main",
@@ -41,18 +41,18 @@
     "summary_zh": "面向 OpenClaw 的医学 AI 技能集，作为研究资源收录。",
     "evidence_url": "https://github.com/FreedomIntelligence",
     "affiliation_note": "Organization publicly identifies itself as a CUHK-Shenzhen research team. / 组织公开说明为港中深研究团队。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "Python",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "FreedomIntelligence/TwinMarket",
     "html_url": "https://github.com/FreedomIntelligence/TwinMarket",
     "description": "[NeurIPS 2025 & ICLR 2025 Financial AI Best Paper Award] A multi-agent framework that leverages LLMs to simulate socio-economic systems",
-    "stargazers_count": 230,
+    "stargazers_count": 231,
     "pushed_at": "2026-03-07T12:33:45Z",
-    "updated_at": "2026-11-30T13:38:47Z",
+    "updated_at": "2026-12-03T19:12:15Z",
     "archived": false,
     "fork": false,
     "default_branch": "main",
@@ -64,10 +64,10 @@
     "summary_zh": "使用大语言模型智能体模拟社会经济系统。",
     "evidence_url": "https://github.com/FreedomIntelligence",
     "affiliation_note": "CUHK-Shenzhen research team organization. / 港中深研究团队组织。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "Python",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "FreedomIntelligence/gamecraft-bench",
@@ -75,7 +75,7 @@
     "description": "Code and Data for paper \"GameCraft-Bench: Can Agents Build Playable Games End-to-End in a Real Game Engine?\"",
     "stargazers_count": 220,
     "pushed_at": "2026-10-22T02:43:44Z",
-    "updated_at": "2026-12-03T09:30:28Z",
+    "updated_at": "2026-12-07T05:03:51Z",
     "archived": false,
     "fork": false,
     "default_branch": "main",
@@ -87,10 +87,10 @@
     "summary_zh": "评测智能体在游戏引擎中构建可玩游戏的能力。",
     "evidence_url": "https://github.com/FreedomIntelligence",
     "affiliation_note": "CUHK-Shenzhen research team organization. / 港中深研究团队组织。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "Shell",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "FreedomIntelligence/BlenderLore",
@@ -110,10 +110,10 @@
     "summary_zh": "研究从教程视频中学习 Blender 编程。",
     "evidence_url": "https://github.com/FreedomIntelligence",
     "affiliation_note": "CUHK-Shenzhen research team organization. / 港中深研究团队组织。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "Python",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "AmphionTeam/FlexiCodec",
@@ -133,10 +133,10 @@
     "summary_zh": "支持动态帧率的神经音频编解码器。",
     "evidence_url": "https://github.com/jiaqili3",
     "affiliation_note": "Author profile states CUHK-Shenzhen affiliation and pins this project. / 作者公开说明港中深关联并置顶此项目。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "Python",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "jiaqili3/DualCodec",
@@ -156,10 +156,10 @@
     "summary_zh": "结合语义表征的低帧率神经音频编解码器。",
     "evidence_url": "https://github.com/jiaqili3",
     "affiliation_note": "Author publicly identifies as a CUHK-Shenzhen PhD student. / 作者公开说明为港中深博士生。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "Jupyter Notebook",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "tonyyxliu/CUHKSZ-CSC4005",
@@ -179,18 +179,18 @@
     "summary_zh": "并行编程课程材料，涵盖 CPU 与 GPU 编程。",
     "evidence_url": "https://github.com/tonyyxliu/CUHKSZ-CSC4005#readme",
     "affiliation_note": "README explicitly identifies CUHK(SZ) CSC4005. / README 明确标注港中深 CSC4005 课程。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "C++",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "Heycys/cuhksz-ml-notes",
     "html_url": "https://github.com/Heycys/cuhksz-ml-notes",
     "description": "Notes from the Machine Learning Course at the Chinese University of Hong Kong, Shenzhen",
-    "stargazers_count": 55,
+    "stargazers_count": 56,
     "pushed_at": "2026-05-20T14:56:01Z",
-    "updated_at": "2026-11-25T13:55:56Z",
+    "updated_at": "2026-12-07T09:11:57Z",
     "archived": false,
     "fork": false,
     "default_branch": "main",
@@ -202,18 +202,18 @@
     "summary_zh": "DDA5001 机器学习笔记，涵盖优化与神经网络等内容。",
     "evidence_url": "https://github.com/Heycys/cuhksz-ml-notes#readme",
     "affiliation_note": "README explicitly identifies CUHKSZ DDA5001. / README 明确标注港中深 DDA5001。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "HTML",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "overdued/world-model-spatial-intelligence-course",
     "html_url": "https://github.com/overdued/world-model-spatial-intelligence-course",
     "description": "World Models & Spatial Intelligence — an open course by CUHK(SZ) SAI BL&SP Group. 世界模型与空间智能开源课程.",
-    "stargazers_count": 15,
+    "stargazers_count": 16,
     "pushed_at": "2026-09-28T17:04:12Z",
-    "updated_at": "2026-11-28T12:02:40Z",
+    "updated_at": "2026-12-04T11:50:03Z",
     "archived": false,
     "fork": false,
     "default_branch": "main",
@@ -225,11 +225,11 @@
     "summary_zh": "世界模型与空间智能课程，包含阅读材料与实验。",
     "evidence_url": "https://github.com/overdued/world-model-spatial-intelligence-course#readme",
     "affiliation_note": "README identifies CUHK(SZ) SAI BL&SP research group. / README 明确标注港中深人工智能学院 BL&SP 课题组。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "license_note": "Code MIT; course content CC BY 4.0; third-party materials retain original terms. / 代码 MIT；课程内容 CC BY 4.0；第三方材料沿用原条款。",
     "language": "Jupyter Notebook",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "Nerolithos/NeuroTrip",
@@ -237,7 +237,7 @@
     "description": "大脑谜境(NeuroTrip)是一场穿越人类意识的迷幻旅行。借助 AI、神经科学与InfoVIs，你将“反主为客”地体验视觉如何欺骗、语言如何塑造、记忆如何重写、恐惧如何预测。欢迎来到你的大脑…但你在学习它时，它也在影响你…                   NeuroTrip —— A trippy experience if the brain functions as a machine and takes you on a trip, making you a part of your brain instead of it being inside of you.",
     "stargazers_count": 23,
     "pushed_at": "2026-08-11T08:41:59Z",
-    "updated_at": "2026-11-16T02:58:04Z",
+    "updated_at": "2026-12-06T07:15:04Z",
     "archived": false,
     "fork": false,
     "default_branch": "main",
@@ -249,10 +249,10 @@
     "summary_zh": "结合 AI 与信息可视化的交互式神经科学体验。",
     "evidence_url": "https://github.com/Nerolithos/weblog",
     "affiliation_note": "NeuroTrip README links the same author’s CUHKSZ weblog; author nominated it in this project request. / README 链接同一作者的港中深博客，且由作者在本次建库请求中主动提名。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "HTML",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "W111aaam/LGUide",
@@ -272,10 +272,10 @@
     "summary_zh": "整合学生日常学习与管理功能的学习面板。",
     "evidence_url": "https://github.com/W111aaam/LGUide#readme",
     "affiliation_note": "README explicitly targets CUHKSZ students. / README 明确面向港中深学生。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "JavaScript",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "jsyzlbw/bbwatch",
@@ -295,18 +295,18 @@
     "summary_zh": "通过编程助手插件跟踪 Blackboard 更新并下载课件。",
     "evidence_url": "https://github.com/jsyzlbw/bbwatch#readme",
     "affiliation_note": "README explicitly targets CUHK-SZ Blackboard. / README 明确面向港中深 Blackboard。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "Python",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "Allgames817/LGU_Credit_Transfer_Search",
     "html_url": "https://github.com/Allgames817/LGU_Credit_Transfer_Search",
     "description": "港中深交流交换课程转学分查询系统",
-    "stargazers_count": 15,
+    "stargazers_count": 16,
     "pushed_at": "2026-11-07T14:02:57Z",
-    "updated_at": "2026-11-14T11:32:41Z",
+    "updated_at": "2026-12-06T11:48:22Z",
     "archived": false,
     "fork": false,
     "default_branch": "main",
@@ -318,10 +318,10 @@
     "summary_zh": "查询交流交换课程的历史转学分对应关系。",
     "evidence_url": "https://github.com/Allgames817/LGU_Credit_Transfer_Search#readme",
     "affiliation_note": "README explicitly identifies CUHK-Shenzhen students as intended users. / README 明确说明面向港中深学生。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "JavaScript",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "doutv/CUHKSZ-Manual",
@@ -341,42 +341,42 @@
     "summary_zh": "社区共同编写的龙大生存手册。",
     "evidence_url": "https://github.com/doutv/CUHKSZ-Manual#readme",
     "affiliation_note": "README names CUHK-Shenzhen Survival Manual. / README 明确命名为龙大生存手册。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": null,
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "Nerolithos/weblog",
     "html_url": "https://github.com/Nerolithos/weblog",
     "description": "CUHKSZ 龙大生存指南、SDS 各科目讲解+样卷分析、一些无聊时开发的小游戏、我发的画稿……总之就是我的龙大生存 blog site 吧",
     "stargazers_count": 23,
-    "pushed_at": "2026-12-03T02:37:12Z",
-    "updated_at": "2026-11-20T19:00:18Z",
+    "pushed_at": "2026-12-07T08:40:03Z",
+    "updated_at": "2026-12-04T14:41:27Z",
     "archived": false,
     "fork": false,
     "default_branch": "main",
     "license": null,
-    "default_branch_commit_at": "2026-12-03T02:36:47Z",
-    "commit_url": "https://github.com/Nerolithos/weblog/commit/5d42470a0e91721693f05fc9a0ff37ab4788503b",
+    "default_branch_commit_at": "2026-12-07T08:39:58Z",
+    "commit_url": "https://github.com/Nerolithos/weblog/commit/cb7ef3379518e83038097f574be6605940d22c37",
     "category": "useful",
     "summary_en": "Personal campus guide and course explanations for CUHKSZ students.",
     "summary_zh": "面向港中深学生的个人校园指南与课程讲解。",
     "evidence_url": "https://github.com/Nerolithos/weblog#readme",
     "affiliation_note": "README explicitly describes a CUHKSZ campus and course blog. / README 明确说明为港中深校园与课程博客。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "language": "JavaScript",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   },
   {
     "full_name": "Josh-Zhangccc/better-sissearch",
     "html_url": "https://github.com/Josh-Zhangccc/better-sissearch",
     "description": "BetterSISSearch — fast, visual course planner for CUHK-SZ students (2026 AI Vibe Coding Competition)",
     "demo_url": "https://josh-zhangccc.github.io/better-sissearch/",
-    "stargazers_count": 0,
+    "stargazers_count": 1,
     "pushed_at": "2026-11-28T12:12:07Z",
-    "updated_at": "2026-11-24T02:37:17Z",
+    "updated_at": "2026-12-06T16:12:51Z",
     "archived": false,
     "fork": false,
     "default_branch": "main",
@@ -388,10 +388,10 @@
     "summary_zh": "面向港中深学生的选课排表器：把 SIS Class Search 课表快照做成可视化时间表，冲突实时标红，并直接给出可复制的 4 位 class number，无需登录。",
     "evidence_url": "https://github.com/Josh-Zhangccc/better-sissearch#readme",
     "affiliation_note": "README explicitly targets CUHK-SZ undergraduates and links a live demo built on SIS Class Search data. / README 明确面向港中深本科生，并链接基于 SIS Class Search 数据的在线演示。",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-07",
     "contact_status": "not_contacted",
     "license_note": "No license file in the repository; listed as a public resource with reuse permission unconfirmed. Data is a snapshot of SIS Class Search listings. / 仓库无许可文件，按公开资源收录，复用授权未确认；数据取自 SIS Class Search 课表快照。",
     "language": "HTML",
-    "language_checked_on": "2026-12-03"
+    "language_checked_on": "2026-12-07"
   }
 ]
